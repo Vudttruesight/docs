@@ -1,0 +1,109 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "almond",
+  "name": "Supa",
+  "description": "Documentation for Supa — the mobile-first, AI-powered operations platform for distributed frontline teams.",
+  "colors": {
+    "primary": "#7258fc",
+    "light": "#bd9dfc",
+    "dark": "#7258fc"
+  },
+  "favicon": "https://media.brand.dev/cac4c3ef-285e-468b-bb18-92bed5eadac0.png",
+  "icons": {
+    "library": "lucide"
+  },
+  "styling": {
+    "eyebrows": "breadcrumbs"
+  },
+  "contextual": {
+    "options": ["copy", "view", "assistant"]
+  },
+  "navigation": {
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Home",
+          "icon": "house",
+          "href": "https://supatechnologylimited.mintlify.app"
+        },
+        {
+          "anchor": "Sign Up Free",
+          "icon": "user-plus",
+          "href": "https://app.allsupa.com/signup"
+        },
+        {
+          "anchor": "Book a Demo",
+          "icon": "calendar",
+          "href": "https://calendly.com/allsupa-marketing/30min"
+        }
+      ]
+    },
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "how-it-works"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/checklists-audits",
+              "features/training",
+              "features/task-management",
+              "features/team-chat",
+              "features/heads-up",
+              "features/issues-investigations",
+              "features/analytics",
+              "features/ai"
+            ]
+          },
+          {
+            "group": "Solutions",
+            "pages": [
+              "solutions/safety-compliance",
+              "solutions/operational-excellence",
+              "solutions/risk-management",
+              "solutions/environment-sustainability"
+            ]
+          },
+          {
+            "group": "Use Cases",
+            "pages": [
+              "use-cases/retail-chains",
+              "use-cases/hospitality",
+              "use-cases/education",
+              "use-cases/facility-management",
+              "use-cases/logistics"
+            ]
+          },
+          {
+            "group": "Account & Billing",
+            "pages": [
+              "pricing",
+              "faq"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "links": [],
+    "primary": {
+      "type": "button",
+      "label": "Start Free",
+      "href": "https://app.allsupa.com/signup"
+    }
+  },
+  "footer": {
+    "socials": {
+      "linkedin": "https://linkedin.com/company/allsupa"
+    }
+  }
+}

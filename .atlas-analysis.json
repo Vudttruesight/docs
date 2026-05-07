@@ -1,0 +1,89 @@
+{
+  "projectType": "saas",
+  "projectName": "Supa",
+  "projectDescription": "Supa is a mobile-first, AI-powered operations platform that helps distributed teams verify standards, automate field tasks, and manage frontline workflows with GPS-verified proof.",
+  "theme": "almond",
+  "primaryColor": "#7258fc",
+  "lightColor": "#bd9dfc",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "how-it-works"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/checklists-audits",
+              "features/training",
+              "features/task-management",
+              "features/team-chat",
+              "features/heads-up",
+              "features/issues-investigations",
+              "features/analytics",
+              "features/ai"
+            ]
+          },
+          {
+            "group": "Solutions",
+            "pages": [
+              "solutions/safety-compliance",
+              "solutions/operational-excellence",
+              "solutions/risk-management",
+              "solutions/environment-sustainability"
+            ]
+          },
+          {
+            "group": "Use Cases",
+            "pages": [
+              "use-cases/retail-chains",
+              "use-cases/hospitality",
+              "use-cases/education",
+              "use-cases/facility-management",
+              "use-cases/logistics"
+            ]
+          },
+          {
+            "group": "Account & Billing",
+            "pages": [
+              "pricing",
+              "faq"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "AI-powered checklist and training creation",
+    "GPS-verified task completion with live photo proof",
+    "Mobile-first checklists and audits for frontline teams",
+    "SOP-based training delivery and tracking",
+    "Real-time team chat and group channels",
+    "Broadcast announcements with read-receipts (Heads Up)",
+    "Incident reporting and investigation management",
+    "Analytics dashboards for compliance and performance trends",
+    "Multi-language support (15 languages via AI translation)",
+    "Multi-location and franchise management"
+  ],
+  "publicApiSurface": [
+    "Checklists & Audits module",
+    "Training (Learning) module",
+    "Task Management module",
+    "Team Chat module",
+    "Heads Up broadcast module",
+    "Issues & Investigations module",
+    "Analytics & Reporting dashboard",
+    "AI assistant for content creation",
+    "GPS location verification",
+    "Live photo upload verification"
+  ]
+}
